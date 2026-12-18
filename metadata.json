@@ -1,0 +1,6 @@
+{
+  "name": "ScamShield",
+  "description": "Offline C CLI detector for SMS phishing and OTP scams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
